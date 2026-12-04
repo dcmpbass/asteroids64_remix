@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Asteroids Hyper 64",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "asteroids64_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "NAHE",
+    "revision": "0"
+  },
+  "notes": "Matching progress is 20.79% bytes · 419/1,042 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
